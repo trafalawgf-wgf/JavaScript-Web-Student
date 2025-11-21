@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Currency Converter</title>
+
+  <!-- Font Awesome (icon) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Biểu tượng trung tâm -->
+    <div class="icon">
+      <i class="fas fa-cog"></i>
+      <i class="fas fa-dollar-sign dollar"></i>
+    </div>
+
+    <h2>Exchange Rate Calculator</h2>
+    <p>Choose the currency and the amounts to get the exchange rate</p>
+
+    <!-- Khu vực chọn đơn vị tiền tệ và nhập số tiền -->
+    <div class="currency-container">
+      <select id="from"></select>
+      <input type="number" id="amountFrom" value="1" min="0">
+    </div>
+
+    <!-- Nút đổi chiều -->
+    <button id="swap">Swap</button>
+
+    <!-- Tỷ giá hiển thị -->
+    <div id="rate">1 USD = 0.88 EUR</div>
+
+    <!-- Kết quả chuyển đổi -->
+    <div class="currency-container">
+      <select id="to"></select>
+      <input type="number" id="amountTo" value="0" readonly>
+    </div>
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
